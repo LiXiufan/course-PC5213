@@ -151,5 +151,5 @@ plt.show()
     print(f"Notebook created at {target_path}")
 
 if __name__ == "__main__":
-    target = os.path.join(r"e:\李修凡的资料\博四（上）\Course\PC5213\code\course-PC5213", "dna_critical_force.ipynb")
+    target = os.path.join(r"/", "dna_critical_force.ipynb")
     create_dna_critical_force_notebook(target)
